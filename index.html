@@ -6,7 +6,11 @@
   <title>Chai Culture | Coming Soon</title>
 
   <!-- Google Fonts -->
+   <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600&family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
@@ -15,55 +19,360 @@
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <header class="navbar">
-    <div class="nav-container">
+<header class="navbar">
+  <div class="nav-container">
 
-      <div class="brand">
-        <h1 class="logo">Chai Culture</h1>
-        <p class="tagline">Brew the Royal Tradition</p>
+    <!-- LEFT BRAND -->
+    <div class="brand">
+      <img src="images/royal-logo.png" alt="Chai Culture Logo" class="brand-logo">
+
+      <div class="brand-text">
+        <h1>Chai Culture</h1>
+        <p>Brew the Royal Tradition</p>
       </div>
+    </div>
 
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Shop</a></li>
-          <li><a href="#">Featured</a></li>
-          <li><a href="#">Products</a></li>
-          <li><a href="#">Blogs</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </nav>
+    <!-- CENTER NAV -->
+    <nav class="nav-center">
+      <ul class="nav-links">
+
+        <li><a href="#home">Home</a></li>
+
+        <li class="dropdown">
+          <a href="#shop">Shop</a>
+          <ul class="dropdown-menu">
+            <li><a href="#products">Chai Blends</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#gift">Royal Gift Boxes</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#products">Products</a></li>
+
+        <li class="dropdown">
+          <a href="#blogs">Blogs</a>
+          <ul class="dropdown-menu">
+            <li><a href="#heritage">Chai Heritage</a></li>
+            <li><a href="#brewing">Brewing Rituals</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+    </nav>
+
+    <!-- RIGHT ICONS -->
+    <div class="nav-actions">
+      <i class="fas fa-heart" title="Wishlist"></i>
+      <i class="fas fa-shopping-bag" title="Cart"></i>
 
       <div class="social-icons">
         <i class="fab fa-instagram"></i>
         <i class="fab fa-facebook-f"></i>
         <i class="fab fa-x-twitter"></i>
       </div>
-
     </div>
-  </header>
 
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <div class="overlay"></div>
+  </div>
+</header>
 
-    <div class="hero-content">
-      <h2>Coming Soon</h2>
-      <h1>Experience Royal Indian Chai</h1>
+  <section class="hero-royal">
+  <div class="hero-overlay"></div>
 
-      <p>
-        Inspired by royal households of India, Chai Culture brings you a premium instant
-        chai premix crafted with heritage, warmth, and authenticity.
-      </p>
+  <div class="hero-inner">
+    <p class="launch-note">LAUNCHING SOON</p>
 
-      <!-- EMAIL SIGNUP -->
-      <div class="email-box">
-        <input type="email" placeholder="Enter your email"/>
-        <button>Notify Me</button>
+    <h1 class="hero-title">
+      Experience Royal Indian Chai
+    </h1>
+
+    <p class="hero-description">
+      Inspired by the royal households of India, Chai Culture brings you a
+      premium instant chai premix crafted with heritage, warmth, and authenticity.
+    </p>
+
+    <div class="royal-divider"></div>
+
+    <form class="royal-signup">
+      <input type="email" placeholder="Enter your email address" required />
+      <button type="submit">Notify Me</button>
+    </form>
+  </div>
+</section>
+
+
+<section class="products-section section-dark reveal">
+  <h2 class="section-title">Our Royal Blends</h2>
+  <p class="section-subtitle">
+    Crafted for those who appreciate heritage in every sip
+  </p>
+
+  <div class="products-grid">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+      <img src="images/product.png" alt="Royal Masala Chai">
+
+      <h3>Royal Masala Chai</h3>
+      <span>Warm • Spiced • Bold</span>
+
+      <div class="product-buttons">
+        <button onclick="addToCart()">Add to Cart</button>
+        <button onclick="addToWishlist()">❤</button>
+        <button class="details-btn" onclick="viewProduct('masala')">
+          View Details
+        </button>
       </div>
     </div>
-  </section>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+      <img src="images/product.png" alt="Kesar Cardamom Chai">
+
+      <h3>Kesar Cardamom Chai</h3>
+      <span>Golden • Aromatic • Smooth</span>
+
+      <div class="product-buttons">
+        <button onclick="addToCart()">Add to Cart</button>
+        <button onclick="addToWishlist()">❤</button>
+        <button class="details-btn" onclick="viewProduct('kesar')">
+          View Details
+        </button>
+      </div>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+      <img src="images/product.png" alt="Adrak Royal Chai">
+
+      <h3>Adrak Royal Chai</h3>
+      <span>Strong • Invigorating • Classic</span>
+
+      <div class="product-buttons">
+        <button onclick="addToCart()">Add to Cart</button>
+        <button onclick="addToWishlist()">❤</button>
+        <button class="details-btn" onclick="viewProduct('adrak')">
+          View Details
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===============================
+   ROYAL BREWING RITUAL
+================================ -->
+<section class="brew-guide reveal section-light reveal">
+  <h2 class="section-title">The Royal Brewing Ritual</h2>
+
+  <div class="brew-steps">
+
+    <div class="brew-step">
+      <div class="brew-image">
+        <img src="images/brew-water.png" alt="Boil Fresh Water">
+        <span class="step-number">01</span>
+      </div>
+      <h4>Boil Fresh Water</h4>
+      <p>Begin with purity — gently heated water prepares the soul of the brew.</p>
+    </div>
+
+    <div class="brew-step">
+      <div class="brew-image">
+        <img src="images/brew-premix.png" alt="Add Chai Premix">
+        <span class="step-number">02</span>
+      </div>
+      <h4>Add Chai Premix</h4>
+      <p>A measured spoon of our signature blend, rich with heritage.</p>
+    </div>
+
+    <div class="brew-step">
+      <div class="brew-image">
+        <img src="images/brew-simmer.png" alt="Simmer Gently">
+        <span class="step-number">03</span>
+      </div>
+      <h4>Simmer Gently</h4>
+      <p>Allow the chai to bloom slowly, releasing warmth and aroma.</p>
+    </div>
+
+    <div class="brew-step">
+      <div class="brew-image">
+        <img src="images/brew-serve.png" alt="Serve Hot">
+        <span class="step-number">04</span>
+      </div>
+      <h4>Serve & Savor</h4>
+      <p>Pour hot, breathe deep, and indulge in a timeless ritual.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===============================
+   ROYAL JOURNAL SECTION
+================================ -->
+<section class="journal-section reveal section-dark">
+
+  <h2 class="section-title">From the Royal Journal</h2>
+
+  <div class="journal-grid">
+
+    <!-- Card 1 -->
+    <article class="journal-card">
+      <div class="journal-image">
+        <img src="images/journal-heritage.jpg" alt="Royal Indian Chai History">
+      </div>
+      <div class="journal-content">
+        <h3>The History of Royal Indian Chai</h3>
+        <p>From palace kitchens to porcelain cups — a story steeped in legacy.</p>
+        <span class="journal-link">Read the Chronicle</span>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="journal-card">
+      <div class="journal-image">
+        <img src="images/journal-spices.jpg" alt="Chai Spices">
+      </div>
+      <div class="journal-content">
+        <h3>Spices That Define Our Blends</h3>
+        <p>Cardamom, ginger, saffron — treasures once reserved for royalty.</p>
+        <span class="journal-link">Explore the Blend</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===============================
+   FAQ SECTION
+================================ -->
+<section class="faq-section reveal section-light reveal">
+
+  <h2 class="section-title">Frequently Asked Questions</h2>
+  <p class="section-subtitle">
+    Everything you need to know about our royal chai experience
+  </p>
+
+  <div class="faq-container">
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What makes Chai Culture different from regular chai?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Our blends are inspired by traditional royal recipes, crafted using
+          premium spices and slow-brew techniques to deliver a rich, authentic
+          taste with modern convenience.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Is the chai premix 100% natural?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Yes. We use carefully sourced natural spices and ingredients with no
+          artificial flavors, ensuring purity and consistency in every cup.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How long does it take to prepare?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Your royal cup of chai is ready in under 2 minutes — simply add hot
+          water, stir, and enjoy.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        When will Chai Culture officially launch?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          We’re launching very soon. Sign up above and be the first to receive
+          exclusive early access and launch offers.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+</section>
+
+
+<section class="reviews-section reveal section-dark reveal">
+
+  <h2 class="section-title">Loved by Chai Connoisseurs</h2>
+
+  <div class="reviews-grid">
+    <div class="review-card">
+      <p>“This chai reminds me of my grandmother’s kitchen — rich and soulful.”</p>
+      <h4>— Ananya R.</h4>
+    </div>
+
+    <div class="review-card">
+      <p>“Elegant, aromatic, and deeply comforting. Truly royal.”</p>
+      <h4>— Rohan M.</h4>
+    </div>
+
+    <div class="review-card">
+      <p>“The packaging, the taste, the experience — everything feels premium.”</p>
+      <h4>— Mehul S.</h4>
+    </div>
+  </div>
+</section>
+</section>
+
+<footer class="footer-royal">
+  <div class="footer-container">
+
+    <!-- LEFT : BRAND (SAME AS NAVBAR) -->
+    <div class="footer-brand">
+      <img src="images/royal-logo.png" alt="Chai Culture Logo" class="footer-logo">
+
+      <div class="footer-brand-text">
+        <h2>Chai Culture</h2>
+        <p>Brew the Royal Tradition</p>
+      </div>
+    </div>
+
+    <!-- CENTER : LINKS -->
+    <div class="footer-links">
+      <a href="#">Shop</a>
+      <a href="#">Blogs</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <!-- RIGHT : SOCIAL -->
+    <div class="footer-social">
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-facebook-f"></i>
+      <i class="fab fa-x-twitter"></i>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Chai Culture. All Rights Reserved.
+  </div>
+</footer>
+
 
   <script src="script.js"></script>
 </body>

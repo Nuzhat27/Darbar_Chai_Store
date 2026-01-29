@@ -1,0 +1,1715 @@
+/* =======================
+   GLOBAL RESET
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #1b0f0a;
+  color: #f5e6c8;
+  overflow-x: hidden;
+}
+/* ===== NAVBAR ===== */
+.navbar {
+  background:
+    linear-gradient(rgba(20, 8, 4, 0.65), rgba(20, 8, 4, 0.65)),
+    url("images/navbar-pattern.png") repeat;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+/* NAV CONTAINER */
+.nav-container {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== LEFT BRAND ===== */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;               /* THIS is the key */
+}
+
+.brand-logo {
+  height: 72px;
+  display: block;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-family: 'Cinzel', serif;
+  font-size: 26px;
+  color: #d4af37;
+  letter-spacing: 2px;
+  line-height: 1;         /* removes vertical air */
+}
+
+.brand-text p {
+  margin: 0;
+  font-size: 12px;
+  color: #f5e6c8;
+  opacity: 0.85;
+  line-height: 1.1;
+}
+
+
+/* ===== CENTER NAV ===== */
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 🔥 BULLETPROOF RESET */
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  list-style: none;          /* ← THIS FIXES THE DOTS */
+  margin: 0;
+  padding: 0;
+}
+
+/* NAV LINKS */
+.nav-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #f5e6c8;             /* base color */
+  letter-spacing: 1.3px;
+  position: relative;
+  padding: 2px 0;
+  display: inline-block;     /* prevents vertical stacking */
+}
+
+/* GOLD HOVER LINE */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 1px;
+  background-color: #d4af37;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #d4af37;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}.navbar {
+  background:
+    linear-gradient(rgba(20, 8, 4, 0.65), rgba(20, 8, 4, 0.65)),
+    url("images/navbar-pattern.png") repeat;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.nav-container {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+
+.brand-logo {
+  height: 46px;
+  width: auto;
+  display: block;
+  margin-right: -10px;   /* ← KEY FIX */
+}
+
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-family: 'Cinzel', serif;
+  font-size: 24px;
+  color: #d4af37;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.brand-text p {
+  margin: 0;
+  font-size: 11px;
+  color: #f5e6c8;
+  opacity: 0.85;
+  line-height: 1.1;
+}
+
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #f5e6c8;
+  letter-spacing: 1.3px;
+  position: relative;
+  padding: 0;
+  line-height: 1;
+  display: inline-block;
+}
+
+.nav-links a:hover {
+  color: #d4af37;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background-color: #d4af37;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.social-icons i {
+  font-size: 15px;
+  color: #d4af37;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.social-icons i:hover {
+  color: #ffffff;
+}
+
+
+/* ===============================
+   HERO ROYAL SECTION (FIXED)
+================================ */
+/* ===============================
+   HERO ROYAL SECTION — FINAL
+================================ */
+
+.hero-royal {
+  position: relative;
+
+  /* Full screen minus navbar height */
+  min-height: calc(100vh - 96px);
+
+  background:
+    /* Elegant royal gold shading (NO blur) */
+    linear-gradient(
+      180deg,
+      rgba(38, 20, 10, 0.35),
+      rgba(38, 20, 10, 0.65)
+    ),
+    url("images/hero.png") center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* SUBTLE GOLD GLOW — NOT MUDDY */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at top,
+      rgba(212, 175, 55, 0.22),
+      transparent 60%
+    );
+  pointer-events: none;
+}
+
+/* CONTENT */
+.hero-inner {
+  position: relative;
+  max-width: 900px;
+  padding: 56px 24px;
+  z-index: 1;
+}
+
+/* ===============================
+   LAUNCH NOTE (BIGGER)
+================================ */
+
+.launch-note {
+  font-family: 'Cinzel', serif;
+  font-size: 14px;               /* increased */
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #f0c75e;
+  margin-bottom: 26px;
+}
+
+/* ===============================
+   MAIN HEADING — ROYAL LETTERING
+================================ */
+
+.hero-title {
+   font-family: 'Great Vibes', cursive;
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  margin: 10px 0 0;
+  /* Warm ivory-gold contrast */
+ color: #e6c15a;
+
+  text-shadow:
+    0 3px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* ===============================
+   DESCRIPTION — CONTRAST FONT
+================================ */
+
+.hero-description {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  line-height: 1.75;
+  max-width: 720px;
+  margin: 30px auto 36px;
+
+  color: rgba(255, 244, 220, 0.9);
+}
+
+/* ===============================
+   DIVIDER
+================================ */
+
+.royal-divider {
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #d4af37,
+    transparent
+  );
+  margin: 34px auto;
+}
+
+/* ===============================
+   EMAIL SIGNUP
+================================ */
+
+.royal-signup {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.royal-signup input {
+  font-family: 'Inter', sans-serif;
+  width: 300px;
+  padding: 14px 16px;
+  font-size: 14px;
+
+  color: #fff2d6;
+  background: rgba(0, 0, 0, 0.45);
+
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  outline: none;
+}
+
+.royal-signup input::placeholder {
+  color: rgba(255, 242, 214, 0.6);
+}
+
+.royal-signup button {
+  font-family: 'Cinzel', serif;
+  padding: 14px 32px;
+  font-size: 14px;
+  letter-spacing: 2px;
+
+  border: none;
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  color: #2a160c;
+
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.royal-signup button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(212, 175, 55, 0.45);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-description {
+    font-size: 17px;
+  }
+
+  .royal-signup {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .royal-signup input {
+    width: 100%;
+    max-width: 340px;
+  }
+}
+
+
+/* ===============================
+   SECTION BASE
+================================ */
+section {
+  padding: 90px 24px;
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Cinzel', serif;
+  font-size: 36px;
+  color: #e6c15a;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: rgba(245,230,200,0.85);
+  margin-bottom: 50px;
+}
+
+/* ===============================
+   PRODUCTS
+================================ */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.product-card {
+  transition: transform .4s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-image {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  background: radial-gradient(circle, #2a160c, #1b0f0a);
+}
+
+.product-image img {
+  width: 100%;
+  position: absolute;
+  inset: 0;
+  transition: opacity .4s ease, transform .4s ease;
+}
+
+.product-image .cup {
+  opacity: 0;
+  transform: scale(1.1);
+}
+
+.product-card:hover .packet {
+  opacity: 0;
+}
+
+.product-card:hover .cup {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ===============================
+   ROYAL BREW GUIDE
+================================ */
+
+.brew-guide {
+  padding: 100px 6%;
+  background: radial-gradient(circle at top, #1e1009, #120805);
+  text-align: center;
+}
+
+/* ===============================
+   GRID
+================================ */
+
+.brew-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 56px;
+  max-width: 1100px;
+  margin: 70px auto 0;
+}
+
+/* ===============================
+   STEP CARD
+================================ */
+
+.brew-step {
+  position: relative;
+  padding: 24px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(212,175,55,0.25);
+  border-radius: 18px;
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.brew-step:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 26px 40px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   IMAGE FRAME
+================================ */
+
+.brew-image {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+
+  background: radial-gradient(circle, #2a160c, #120805);
+  border: 1px solid rgba(212,175,55,0.4);
+}
+
+.brew-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.brew-step:hover .brew-image img {
+  transform: scale(1.08);
+}
+
+/* ===============================
+   STEP NUMBER
+================================ */
+
+.step-number {
+  position: absolute;
+  bottom: -18px;
+  right: 12px;
+
+  font-family: 'Great Vibes', cursive;
+  font-size: 44px;
+  color: #d4af37;
+
+  background: #120805;
+  padding: 4px 10px;
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.brew-step h4 {
+  margin-top: 32px;
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  color: #e6c15a;
+}
+
+.brew-step p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: rgba(245,230,200,0.85);
+  line-height: 1.6;
+}
+
+
+/* ===============================
+   REVIEWS
+================================ */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 32px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.review-card {
+  background: rgba(255,255,255,0.03);
+  padding: 28px;
+  border: 1px solid rgba(212,175,55,0.25);
+  font-style: italic;
+}
+
+/* ===============================
+   BLOG
+================================ */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 32px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.blog-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer {
+  background:
+    linear-gradient(rgba(20,8,4,0.85), rgba(20,8,4,0.85)),
+    url("images/navbar-pattern.png") repeat;
+  border-top: 1px solid rgba(212,175,55,0.35);
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+/* ===== SCROLL REVEAL ANIMATION ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+
+.navbar {
+  background:
+    linear-gradient(rgba(20,8,4,0.75), rgba(20,8,4,0.75)),
+    url("images/navbar-pattern.png") repeat;
+  border-bottom: 1px solid rgba(212,175,55,0.35);
+}
+
+.nav-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 10px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===============================
+   BRAND
+================================ */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-logo {
+  height: 58px;
+}
+
+.brand-text h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 24px;
+  color: #d4af37;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.brand-text p {
+  font-size: 11px;
+  color: #f5e6c8;
+  opacity: 0.85;
+}
+
+/* ===============================
+   NAV LINKS
+================================ */
+
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 14px;
+  letter-spacing: 1.3px;
+  color: #f5e6c8;
+  text-decoration: none;
+  position: relative;
+  padding: 4px 0;
+}
+
+.nav-links a:hover {
+  color: #d4af37;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background: #d4af37;
+  transition: width .3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* ===============================
+   DROPDOWN
+================================ */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 32px;
+  left: 0;
+  background: #1b0f0a;
+  border: 1px solid rgba(212,175,55,0.3);
+  padding: 10px 0;
+  min-width: 180px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: all .3s ease;
+  z-index: 99;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 18px;
+  font-size: 13px;
+}
+
+.dropdown-menu li a:hover {
+  background: rgba(212,175,55,0.08);
+}
+
+/* ===============================
+   RIGHT ICONS
+================================ */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-actions i {
+  color: #d4af37;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.nav-actions i:hover {
+  color: #ffffff;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+}
+
+
+/* ===============================
+   ROYAL PRODUCTS SECTION
+================================ */
+
+.products-section {
+  padding: 100px 6%;
+  background: #120805;
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Cinzel', serif;
+  font-size: 36px;
+  color: #e6c15a;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: rgba(245,230,200,0.85);
+  margin-bottom: 60px;
+}
+
+/* ===============================
+   PRODUCTS GRID
+================================ */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 48px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ===============================
+   PRODUCT CARD
+================================ */
+
+.product-card {
+  background: radial-gradient(
+    circle at top,
+    #24140c,
+    #120805
+  );
+  border: 1px solid rgba(212,175,55,0.35);
+  border-radius: 18px;
+  padding: 36px 28px;
+  transition: 
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 24px 40px rgba(0,0,0,0.6);
+}
+
+/* ===============================
+   PRODUCT IMAGE (ROYAL FRAME)
+================================ */
+
+.product-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin: auto;
+  display: block;
+
+  border-radius: 50%;
+  padding: 22px;
+
+  background: radial-gradient(
+    circle,
+    #2a160c,
+    #120805
+  );
+
+  border: 1px solid rgba(212,175,55,0.4);
+
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.06);
+  border-color: #d4af37;
+  box-shadow: 0 0 0 6px rgba(212,175,55,0.12);
+}
+
+/* ===============================
+   PRODUCT TEXT
+================================ */
+
+.product-card h3 {
+  margin-top: 26px;
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  color: #d4af37;
+}
+
+.product-card span {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  color: rgba(245,230,200,0.8);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.product-buttons {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-buttons button {
+  padding: 12px;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+
+  background: transparent;
+  color: #f5e6c8;
+
+  border: 1px solid rgba(212,175,55,0.6);
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.product-buttons button:hover {
+  background: rgba(212,175,55,0.12);
+  transform: translateY(-1px);
+}
+
+/* PRIMARY CTA */
+.details-btn {
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  color: #2a160c;
+  border: none;
+}
+
+.details-btn:hover {
+  background: linear-gradient(135deg, #e6c15a, #c9a33b);
+}
+
+/* ===============================
+   ROYAL SECTION COLORS
+================================ */
+
+.section-dark {
+  background: radial-gradient(
+    circle at top,
+    #1b0f0a,
+    #120805
+  );
+}
+
+.section-light {
+  background: radial-gradient(
+    circle at top,
+    #24140c,
+    #1b0f0a
+  );
+}
+
+.brew-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* FORCE 4 in one row */
+  gap: 2.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+
+.journal-section {
+  padding: 6rem 2rem;
+}
+
+.journal-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+}
+
+.journal-card {
+  background: linear-gradient(
+    to top,
+    rgba(20, 10, 5, 0.9),
+    rgba(20, 10, 5, 0.4)
+  );
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.journal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+.journal-image img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  filter: brightness(0.85);
+}
+
+.journal-content {
+  padding: 2rem;
+}
+
+.journal-content h3 {
+  color: #d4af37;
+  font-family: "Cinzel", serif;
+  margin-bottom: 0.75rem;
+}
+
+.journal-content p {
+  color: #f3e9dc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.journal-link {
+  color: #d4af37;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+  padding-bottom: 2px;
+}
+/* ===============================
+   ROYAL FAQ SECTION
+================================ */
+
+.faq-section {
+  padding: 100px 24px;
+  background: radial-gradient(
+    circle at top,
+    #24140c,
+    #1b0f0a
+  );
+  text-align: center;
+}
+
+/* ===============================
+   FAQ CONTAINER
+================================ */
+
+.faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* ===============================
+   FAQ ITEM (CARD)
+================================ */
+
+.faq-item {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.faq-item:hover {
+  border-color: rgba(212, 175, 55, 0.6);
+  box-shadow: 0 18px 32px rgba(0,0,0,0.55);
+}
+
+/* ===============================
+   QUESTION BUTTON
+================================ */
+
+.faq-question {
+  width: 100%;
+  padding: 22px 26px;
+  background: transparent;
+  border: none;
+  outline: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-family: 'Cinzel', serif;
+  font-size: 16px;
+  letter-spacing: 0.8px;
+  color: #e6c15a;
+
+  cursor: pointer;
+  text-align: left;
+}
+
+/* PLUS ICON */
+.faq-question span {
+  font-size: 22px;
+  color: #d4af37;
+  transition: transform 0.35s ease;
+}
+
+/* ===============================
+   ANSWER (ACCORDION)
+================================ */
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s ease;
+  background: rgba(0,0,0,0.25);
+}
+
+/* TEXT */
+.faq-answer p {
+  padding: 0 26px 24px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: rgba(245, 230, 200, 0.88);
+}
+
+/* ===============================
+   ACTIVE STATE
+================================ */
+
+.faq-item.active .faq-answer {
+  max-height: 220px; /* enough for your content */
+}
+
+.faq-item.active .faq-question span {
+  transform: rotate(45deg); /* + turns into × */
+}
+
+/* ===============================
+   MOBILE TUNING
+================================ */
+
+@media (max-width: 768px) {
+  .faq-question {
+    font-size: 15px;
+    padding: 20px 22px;
+  }
+
+  .faq-answer p {
+    font-size: 15px;
+  }
+}/* =========================
+   ROYAL FOOTER
+   ========================= */
+
+/* =========================
+   ROYAL FOOTER
+   ========================= */
+
+.footer-royal {
+  background:
+    linear-gradient(rgba(20, 8, 4, 0.75), rgba(20, 8, 4, 0.75)),
+    url("images/navbar-pattern.png") repeat;
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
+  padding: 40px 0 20px; /* reduced height */
+}
+
+/* =========================
+   FOOTER CONTAINER (GRID)
+   ========================= */
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 40px;
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+}
+
+/* =========================
+   BRAND (LEFT)
+   ========================= */
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* tighter gap */
+}
+
+.footer-logo {
+  height: 80px; /* larger but controlled */
+}
+
+.footer-brand-text h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 28px;
+  letter-spacing: 2.2px;
+  color: #d4af37;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.footer-brand-text p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  color: #f5e6c8;
+  opacity: 0.9;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* =========================
+   NAV LINKS (CENTER)
+   ========================= */
+
+.footer-links {
+  justify-self: center;
+  display: flex;
+  gap: 42px;
+}
+
+.footer-links a {
+  position: relative;
+  font-family: 'Cinzel', serif;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  color: #f5e6c8;
+  text-decoration: none;
+  padding: 4px 0;
+  transition: color 0.3s ease;
+}
+
+/* Gold underline hover */
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background-color: #d4af37;
+  transition: width 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #d4af37;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   SOCIAL ICONS (RIGHT)
+   ========================= */
+
+.footer-social {
+  display: flex;
+  gap: 22px;
+}
+
+.footer-social i {
+  font-size: 18px;
+  color: #d4af37; /* gold by default */
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social i:hover {
+  color: #ffffff; /* navbar-style hover */
+  transform: translateY(-2px);
+}
+
+/* =========================
+   FOOTER BOTTOM TEXT
+   ========================= */
+
+.footer-bottom {
+  margin-top: 20px;
+  text-align: center;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #d4af37;
+  opacity: 0.85;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-brand {
+    justify-content: center;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===============================
+   ROYAL BREWING RITUAL SECTION
+================================ */
+
+.brew-guide {
+  padding: 100px 60px;
+  
+  text-align: center;
+}
+
+/* Section heading */
+.brew-guide .section-title {
+  font-family: 'Cormorant SC', serif;
+  font-size: 42px;
+  margin-bottom: 60px;
+  color: #2b1a12;
+  letter-spacing: 1px;
+}
+
+/* Steps container */
+.brew-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual step */
+.brew-step {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Circular image wrapper */
+.brew-image {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: radial-gradient(circle, #3b2a1f, #1e120c);
+  border: 2px solid #caa45d;
+  position: relative;
+}
+
+/* Image inside circle — FIXES CROPPING */
+.brew-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* 🔥 KEY PROPERTY */
+}
+
+/* Step number */
+.step-number {
+  position: absolute;
+  bottom: -10px;
+  right: -10px;
+
+  width: 38px;
+  height: 38px;
+  background: #caa45d;
+  color: #2b1a12;
+
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: 'Inter', sans-serif;
+}
+
+/* Step title */
+.brew-step h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: #2b1a12;
+  margin-bottom: 10px;
+}
+
+/* Step description */
+.brew-step p {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #5a4638;
+  line-height: 1.6;
+}
+
+/* Hover effect */
+.brew-step:hover .brew-image img {
+  transform: scale(1.05);
+  transition: transform 0.4s ease;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .brew-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .brew-guide {
+    padding: 70px 25px;
+  }
+
+  .brew-guide .section-title {
+    font-size: 32px;
+  }
+
+  .brew-steps {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .brew-image {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+/* ===============================
+   GLOBAL RESPONSIVE FIXES
+================================ */
+@media (max-width: 1200px) {
+  .nav-center {
+    position: static;
+    transform: none;
+  }
+}
+
+/* ===============================
+   TABLET (≤ 1024px)
+================================ */
+@media (max-width: 1024px) {
+
+  /* NAVBAR */
+  .nav-container {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .nav-center {
+    order: 3;
+    width: 100%;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  /* HERO */
+  .hero-title {
+    font-size: 54px;
+  }
+
+  /* PRODUCTS */
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* BREW GUIDE */
+  .brew-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* JOURNAL */
+  .journal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* FOOTER */
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-links,
+  .footer-social {
+    justify-content: center;
+  }
+}
+
+/* ===============================
+   MOBILE (≤ 768px)
+================================ */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .brand-logo {
+    height: 48px;
+  }
+
+  .brand-text h1 {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  /* HERO */
+  .hero-royal {
+    min-height: auto;
+    padding: 100px 0;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .royal-signup {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .royal-signup input {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  /* PRODUCTS */
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card img {
+    width: 170px;
+    height: 170px;
+  }
+
+  /* BREW GUIDE */
+  .brew-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .brew-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  /* REVIEWS */
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* FAQ */
+  .faq-question {
+    font-size: 15px;
+  }
+}
+
+/* ===============================
+   SMALL MOBILE (≤ 480px)
+================================ */
+@media (max-width: 480px) {
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .section-subtitle {
+    font-size: 14px;
+  }
+
+  .hero-title {
+    font-size: 34px;
+  }
+
+  .brew-step h4 {
+    font-size: 16px;
+  }
+
+  .brew-step p {
+    font-size: 13px;
+  }
+
+  .footer-brand-text h2 {
+    font-size: 22px;
+  }
+}
+
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.brew-guide {
+  padding: 100px 60px;
+  text-align: center;
+  /* background removed! */
+}
+/* 1. Update the Main Section Title */
+.brew-guide .section-title {
+  font-family: 'Cinzel', serif; /* Matching your earlier styling */
+  font-size: 42px;
+  margin-bottom: 60px;
+  color: #e6c15a; /* Use the Gold from your FAQ image */
+  letter-spacing: 2px;
+}
+
+/* 2. Update the Step Titles (e.g., "Boil Fresh Water") */
+.brew-step h4 {
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  color: #d4af37; /* Lighter gold for clarity */
+  margin-bottom: 10px;
+}
+
+/* 3. Update the Description Text */
+.brew-step p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  color: rgba(245, 230, 200, 0.85); /* Ivory/Cream with slight transparency */
+  line-height: 1.6;
+}

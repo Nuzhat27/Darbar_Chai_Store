@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="product-detail-page">
+  <h1 id="productName"></h1>
+  <p id="productDesc"></p>
+
+  <button>Add to Cart</button>
+  <button>❤ Wishlist</button>
+
+  <h3>You May Also Like</h3>
+  <p>Royal Masala • Kesar • Adrak</p>
+</section>
+
+<script>
+  const products = {
+    masala: {
+      name: "Royal Masala Chai",
+      desc: "A bold, spiced blend inspired by royal Indian kitchens."
+    },
+    kesar: {
+      name: "Kesar Cardamom Chai",
+      desc: "Golden saffron chai with aromatic cardamom."
+    },
+    adrak: {
+      name: "Adrak Royal Chai",
+      desc: "Strong ginger-forward chai for true connoisseurs."
+    }
+  };
+
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+
+  document.getElementById("productName").innerText = products[id].name;
+  document.getElementById("productDesc").innerText = products[id].desc;
+</script>
+
+</body>
+</html>
